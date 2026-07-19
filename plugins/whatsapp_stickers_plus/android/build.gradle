@@ -1,0 +1,29 @@
+group 'dev.applicazza.flutter.plugins.whatsapp_stickers_plus'
+version '1.0-SNAPSHOT'
+
+// Aplica el plugin de Android para que el bloque `android` sea reconocido.
+apply plugin: 'com.android.library'
+apply plugin: 'kotlin-android'
+
+android {
+    // Especifica el namespace, requerido por AGP moderno.
+    namespace 'dev.applicazza.flutter.plugins.whatsapp_stickers_plus'
+
+    // Usa la misma versión que tu app principal
+    compileSdkVersion 36
+    
+    defaultConfig {
+        minSdkVersion 21
+    }
+
+    // Alinea la versión de Java con la app principal
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+// Alinea la versión de Kotlin con la app principal
+kotlin {
+    jvmToolchain(17)
+}

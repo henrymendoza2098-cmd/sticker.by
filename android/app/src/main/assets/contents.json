@@ -1,0 +1,8 @@
+{
+  "android_client_authorities": [
+    "com.example.sticker_fast.stickercontentprovider"
+  ],
+  "ios_app_store_link": "",
+  "android_play_store_link": "",
+  "sticker_packs": []
+}
